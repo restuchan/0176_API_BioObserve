@@ -49,12 +49,14 @@ Format respons: `{ "success": true/false, "message": "...", "data": ... }`.
 ## 5. Struktur Proyek
 ```
 database/      schema.sql, seed.sql
-src/config/    koneksi MySQL
-src/controllers/ logika bisnis
-src/middleware/  verifyToken, requireRole, error handler
-src/routes/    definisi endpoint
-src/utils/     format respons, validator
+config/        koneksi MySQL
+controllers/   logika bisnis
+middleware/    verifyToken, requireRole, error handler
+routes/        definisi endpoint
+utils/         format respons, validator
 uploads/       berkas foto (tidak di-commit)
+app.js         konfigurasi Express
+server.js      entry point
 ```
 
 ## 6. Progress Mingguan (Weekly Progress)
