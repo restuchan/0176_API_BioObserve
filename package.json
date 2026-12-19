@@ -2,10 +2,10 @@
   "name": "bioobserve-api",
   "version": "1.0.0",
   "description": "REST API BioObserve - pencatatan dan pemantauan keanekaragaman hayati",
-  "main": "src/server.js",
+  "main": "server.js",
   "scripts": {
-    "start": "node src/server.js",
-    "dev": "node --watch src/server.js"
+    "start": "node server.js",
+    "dev": "node --watch server.js"
   },
   "license": "ISC",
   "dependencies": {
