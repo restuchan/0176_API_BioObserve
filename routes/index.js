@@ -14,5 +14,12 @@ router.get('/health', async (req, res) => {
 
 router.use('/auth', require('./auth.routes'));
 router.use('/users', require('./user.routes'));
+router.use('/categories', require('./category.routes'));
+router.use('/species', require('./species.routes'));
+router.use('/locations', require('./location.routes'));
+router.use('/observations', require('./observation.routes'));
+router.use('/photos', require('./photo.routes'));
+router.use('/map', require('./map.routes'));
+router.use('/reports', require('./report.routes'));
 
 module.exports = router;
